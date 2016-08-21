@@ -167,7 +167,9 @@ app('Dingo\Api\Auth\Auth')->extend('custom', function ($app) {
 
 ### Protecting Endpoints
 
-You can enable or disable protection at the route or group level by enabled the `api.auth` route middleware.
+You can enable or disable protection at the route or group level by enabled the `api.auth` route middleware. 
+
+> If you are using OAuth2, and using the bridge package, you do not need to register it's middlewares. The `api.auth` middleware handles everything, but doesn't hurt to register them anyway.
 
 #### Require Authentication On All Routes
 
