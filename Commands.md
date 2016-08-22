@@ -34,6 +34,8 @@ This command will cache your API routes alongside the main application routes. W
 
 Your routes should either appear in the main `app/Http/routes.php` file or be included within that file for caching to take affect.
 
+**Important:** Running `route:cache` by itself will prevent your API routes from being accessible.
+
 ##### Examples
 
 ```
