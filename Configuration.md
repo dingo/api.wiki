@@ -16,7 +16,7 @@ There's three different trees: `x`, `prs`, and `vnd`. The standards tree you use
 - The personal tree (`prs`) is primarily meant for projects that are not distributed commerically.
 - The vendor tree (`vnd`) is primarily meant for projects that are publically available and distributed.
 
-> Subtypes using the personal or vendor trees are *technically* meant to register with the IANA.
+> Subtypes using the personal or vendor trees are *technically* meant to register with the IANA, but are not required to. 
 
 You can configure this in your `.env` file.
 
