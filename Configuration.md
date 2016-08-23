@@ -18,6 +18,8 @@ There's three different trees: `x`, `prs`, and `vnd`. The standards tree you use
 
 > Subtypes using the personal or vendor trees are *technically* meant to register with the IANA, but are not required to. 
 
+At the end of the day, if you aren't sure which to pick the `x` or unregistered tree is always a safe bet.
+
 You can configure this in your `.env` file.
 
 ```
