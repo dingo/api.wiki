@@ -27,7 +27,9 @@ This package makes use of a 3rd party package to integrate JWT authentication. P
 Once you have the package you can configure the provider in your `config/api.php` file or in a service provider or bootstrap file.
 
 ```php
-'jwt' => 'Dingo\Api\Auth\Provider\JWT'
+'auth' => [
+    'jwt' => 'Dingo\Api\Auth\Provider\JWT',
+],
 ```
 
 ```php
@@ -154,7 +156,9 @@ class CustomProvider extends Authorization
 Once you've implemented your authentication provider you can configure it in your `config/api.php` file.
 
 ```php
-'custom' => 'CustomProvider'
+'auth' => [
+    'custom' => 'CustomProvider',
+],
 ```
 
 Or from your bootstrap file or service provider.
