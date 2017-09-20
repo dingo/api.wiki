@@ -1,7 +1,7 @@
 To install this package you will need:
 
-- Laravel 5.1+ or Lumen 5.1+
-- PHP 5.5.9+
+- Laravel 5.5+ or Lumen 5.5+
+- PHP ^7.0
 
 You must then modify your `composer.json` file and run `composer update` to include the latest version of the package in your project.
 
