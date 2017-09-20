@@ -1,6 +1,5 @@
 To install this package you will need:
 
-- Laravel 5.5+ or Lumen 5.5+
 - PHP ^7.0
 
 You must then modify your `composer.json` file and run `composer update` to include the latest version of the package in your project.
@@ -23,14 +22,6 @@ composer require dingo/api:1.0.x@dev
 Once the package is installed the next step is dependant on which framework you're using.
 
 ### Laravel
-
-Open `config/app.php` and register the required service provider **above** your application providers.
-
-```php
-'providers' => [
-    Dingo\Api\Provider\LaravelServiceProvider::class
-]
-```
 
 If you'd like to make configuration changes in the configuration file you can pubish it with the following Aritsan command:
 
