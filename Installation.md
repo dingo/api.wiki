@@ -17,7 +17,7 @@ Once the package is installed the next step is dependant on which framework you'
 
 ### Laravel
 
-If you'd like to make configuration changes in the configuration file you can pubish it with the following Aritsan command:
+If you'd like to make configuration changes in the configuration file you can publish it with the following Artisan command:
 
 ```
 php artisan vendor:publish --provider="Dingo\Api\Provider\LaravelServiceProvider"
