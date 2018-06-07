@@ -86,7 +86,10 @@ public function index()
 
 #### `@Versions`
 
-An action may be available across multiple API versions. When generating documentation this annnotation is used to determine what actions will be included once generated.
+An action may be available across multiple API versions. When generating documentation this annotation is used to determine what actions will be included once generated.
+
+If an action responds to all versions, opt out this annotation.
+Define one, two or more versions that you know this action should respond to.
 
 ```php
 /**
@@ -184,6 +187,9 @@ public function store()
 An `@Request` should always be followed by an `@Response` which defines the status code along with the content type, body, and headers.
 
 Much like a request the response body can be a string (make sure to change the `contentType`) or an annotation array which will be encoded as JSON.
+
+**Heads up** often times an array of the objects is returned. Use curly bracelets instead of brackets to define arrays.
+`body={"id": 10, {"user": {"username": "foo"}, {"email": "bar"}}}` 
 
 ```php
 /**
