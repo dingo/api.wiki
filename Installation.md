@@ -9,7 +9,7 @@ You must then modify your `composer.json` file and run `composer update` to incl
 
 ```json
 "require": {
-    "dingo/api": "2.0.0-beta1"
+    "dingo/api": "^2"
 }
 ```
 
