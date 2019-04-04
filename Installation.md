@@ -3,7 +3,7 @@ Please note, that only versions 5.5+ of Laravel/Lumen are supported. Additionall
 
 To install this package you will need:
 
-- PHP ^7.0
+- PHP ^7.1 (However soon to be PHP 7.2)
 
 You must then modify your `composer.json` file and run `composer update` to include the latest version of the package in your project.
 
