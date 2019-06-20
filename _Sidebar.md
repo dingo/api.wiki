@@ -13,3 +13,4 @@
 13. [Commands](https://github.com/dingo/api/wiki/Commands)
 14. [Package Incompatibilities](https://github.com/dingo/api/wiki/Package-Incompatibilities)
 15. [Known Issues](https://github.com/dingo/api/wiki/Known-Issues)
+16. [Misc](https://github.com/dingo/api/wiki/Misc)
