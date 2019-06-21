@@ -1,5 +1,5 @@
 ### Requirements
-Please note, that only versions 5.5+ of Laravel/Lumen are supported. Additionally, only version 2 of this package is supported.
+Please note, that only versions 5.6+ of Laravel/Lumen are supported. Additionally, only version 2 of this package is supported.
 
 To install this package you will need:
 
