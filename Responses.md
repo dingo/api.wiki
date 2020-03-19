@@ -60,6 +60,20 @@ class UserController extends BaseController
 }
 ```
 
+You can also specify a transformer for array responses.
+
+```php
+class UserController extends BaseController
+{
+	public function show($id)
+	{
+                $setOfThings = [ 'a' => 1, 'b' => 2 ];
+
+		return $this->response->array($setOfThings, new ArbitraryTransformer);
+	}
+}
+```
+
 #### Responding With A Single Item
 
 ```php
