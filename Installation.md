@@ -5,7 +5,7 @@ In any case, there is **very limited support for Lumen**. If you are starting a 
 
 | Dingo Version | Laravel Version | Minimum PHP version | Supported?  |
 | :-----------: |:---------------:|:-------------------:|:-----------:|
-| 1.x.x         | Pre 5.5         |                     | No          |
+| 1.x.x         | Pre 5.6         |                     | No          |
 | 2.x.x         | 5.6 - 6.x       | PHP 7.1 - 7.2       | Not for long|
 | 3.x.x         | 7.x             | PHP 7.2.5           | Yes         |
 
