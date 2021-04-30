@@ -6,8 +6,8 @@ In any case, there is **very limited support for Lumen**. If you are starting a 
 | Dingo Version | Laravel Version | Minimum PHP version | Supported?  |
 | :-----------: |:---------------:|:-------------------:|:-----------:|
 | 1.x.x         | Pre 5.6         |                     | No          |
-| 2.x.x         | 5.6 - 6.x       | PHP 7.1 - 7.2       | Not for long|
-| 3.x.x         | 7.x             | PHP 7.2.5           | Yes         |
+| 2.x.x         | 5.6 - 6.x       | PHP 7.1 - 7.2       | No          |
+| 3.x.x         | 7.x - 8.x       | PHP 7.2.5           | Yes         |
 
 You must then modify your `composer.json` file and run `composer update` to include the latest version of the package in your project.
 
